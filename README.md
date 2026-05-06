@@ -1,0 +1,2 @@
+# Lubuntu-Technology
+LXQt
